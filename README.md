@@ -23,10 +23,17 @@ up a Ruby environment and running `gem install`.
 
 See the [smeagol.dev website](https://smeagol.dev/) for more install options.
 
-If you use the Rust programming language, you can also install this tool using Cargo:
+If you use the Rust programming language, you can also install this tool from source using Cargo:
 
 ```bash
 cargo install smeagol-wiki
+```
+
+If you have have [cargo-bininstall](https://github.com/cargo-bins/cargo-binstall/)
+installed, you can install prebuilt binaries with:
+
+```bash
+cargo binstall --strategies crate-meta-data smeagol-wiki
 ```
 
 Nix users can also install it through nixpkgs:
